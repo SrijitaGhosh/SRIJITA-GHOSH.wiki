@@ -10,6 +10,10 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 
 ## How to create an account on WordPress
 Go to WordPress Website.
+
 Click on **Start your website**.
 
 ![How to start an account on WordPress](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-04%20222628.png)
+
+Now click on **Create Your Account.**
+
