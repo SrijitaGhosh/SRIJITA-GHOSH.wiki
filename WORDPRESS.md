@@ -24,6 +24,7 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 * Now click on **Create Your Account**.
 
 
+
 **STEP 2**
 
 ## How to get a Domain
@@ -40,5 +41,11 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 * Click on **Start with a free Website**.
 
 ![Start with a free website](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-09%20223038_LI.jpg)
+
+
+**STEP 3**
+
+## Name your site here
+
 
 
