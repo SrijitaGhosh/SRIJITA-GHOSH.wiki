@@ -9,6 +9,8 @@ To know more about WordPress:
 https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaign=google_wpcom_search_brand_desktop_in_en&utm_medium=paid_search&keyword=wordpress&creative=329641414965&campaignid=683204332&adgroupid=31861711621&matchtype=e&device=c&network=g&targetid=aud-1246208845676:kwd-313411415&gclsrc=aw.ds&gclid=CjwKCAjw0qOIBhBhEiwAyvVcf_rao2JHmaaYD2e2Sw3iw4vEcgAhTHvAujIidRn0Ib7eJ5QeMQpyiBoCIS4QAvD_BwE
 
 ## How to create an account on WordPress
+
+STEP 1
 * Go to WordPress Website.
 
 * Click on **Start your website**.
@@ -16,4 +18,18 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 ![How to start an account on WordPress](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-04%20222628.png)
 
 * Now click on **Create Your Account.**
+
+STEP 2
+
+## How to get a Domain
+
+First choose a Domain name.
+
+Click on **Start with a free Website**.
+
+On the next screen, You can see a new screen-** Choose a Plan**.
+
+Now click on **Start With A Free Site**.
+
+
 
