@@ -10,26 +10,28 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 
 ## How to create an account on WordPress
 
-STEP 1
+**STEP 1**
 * Go to WordPress Website.
 
 * Click on **Start your website**.
 
 ![How to start an account on WordPress](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-04%20222628.png)
 
-* Now click on **Create Your Account.**
+* Put your **Email id > Username > Password**
 
-STEP 2
+![Create Your Account](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-04%20223230_LI%20(3).jpg)
+
+* Now click on **Create Your Account**.
+
+
+**STEP 2**
 
 ## How to get a Domain
 
-First choose a Domain name.
+* First choose a Domain name.
 
-Click on **Start with a free Website**.
+* Click on **Start with a free Website**.
 
-On the next screen, You can see a new screen-** Choose a Plan**.
+* On the next screen, You can see a new screen-** Choose a Plan**.
 
-Now click on **Start With A Free Site**.
-
-
-
+* Now click on **Start With A Free Site**.
