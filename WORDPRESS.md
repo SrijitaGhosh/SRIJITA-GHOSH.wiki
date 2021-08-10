@@ -46,6 +46,15 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 **STEP 3**
 
 ## Name your site here
+![Name the site](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-09%20223333_LI%20(2).jpg)
 
 
+* Click on **Give your site a name**.
+
+* Enter a **title**.
+
+* Click on **Save setting** > **Return to My Page**.
+
+
+## Know how to create a page
 
