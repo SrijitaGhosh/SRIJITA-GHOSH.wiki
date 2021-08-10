@@ -29,10 +29,16 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 ## How to get a Domain
 
 * First choose a Domain name.
+
+
 ![Choose a domain name](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-09%20220612.png)
 
-* Click on **Start with a free Website**.
 
 * On the next screen, You can see a new screen-** Choose a Plan**.
 
-* Now click on **Start With A Free Site**.
+
+* Click on **Start with a free Website**.
+
+![Start with a free website](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-09%20223038_LI.jpg)
+
+
