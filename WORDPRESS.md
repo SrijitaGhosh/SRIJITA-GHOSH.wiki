@@ -109,11 +109,13 @@ You can create more pages just click on sidebar in the same way.
 
 * Click on Menus > Create New Menu.
 
+![Create New Menus](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20140913.png)
+
 * Now Name Your Menu > Menu Location.
 
 * Click on Next. 
 
-* Go to Add Items -
+* Go to Add Items. Choose it accordingly.
 
 * Click on Save Changes.
 
