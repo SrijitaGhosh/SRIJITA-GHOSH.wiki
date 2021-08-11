@@ -89,4 +89,10 @@ STEP 5
 
 ![Add a Page](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20131722.png)
 
+* Pick a pre-defined layout.
+
+* A new screen will open.
+
+* Click on Publish.
+
 
