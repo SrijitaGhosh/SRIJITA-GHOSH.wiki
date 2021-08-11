@@ -101,3 +101,17 @@ STEP 5
 
 You can create more pages just click on sidebar in the same way.
 
+Know how to create top main menu
+
+Click on Appearance > Customize.
+
+Click on Menus > Create New Menu.
+
+Now Name Your Menu > Menu Location.
+
+Click on Next. 
+
+Go to Add Items -
+
+Click on Save Changes.
+
