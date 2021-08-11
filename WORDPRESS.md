@@ -93,6 +93,11 @@ STEP 5
 
 * A new screen will open.
 
+
+![Click on publish.](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20131907.png)
+
+
 * Click on Publish.
 
+You can create more pages just click on sidebar in the same way.
 
