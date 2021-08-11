@@ -101,23 +101,27 @@ STEP 5
 
 You can create more pages just click on sidebar in the same way.
 
+**STEP 6**
+
 ## Know how to create top main menu
 
-* Click on Appearance > Customize.
+* Click on **Appearance **> **Customize**.
 
 ![Appearance > Customize](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20134851.png)
 
-* Click on Menus > Create New Menu.
+* Click on **Menus** > **Create New Menu**.
 
 ![Create New Menus](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20140913.png)
 
-* Now Name Your Menu > Menu Location.
+* Now** Name Your Menu** > **Menu Location**.
 
 ![Menus > Menu Location](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20141146.png)
 
-* Click on Next. 
+* Click on **Next**. 
 
-* Go to Add Items. Choose it accordingly.
+* Go to Add Pages. Choose it accordingly.
 
-* Click on Save Changes.
+![Choose Menus accordingly](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20141252.png)
+
+* Click on **Save Changes**.
 
