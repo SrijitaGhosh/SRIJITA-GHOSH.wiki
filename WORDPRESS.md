@@ -101,7 +101,7 @@ STEP 5
 
 You can create more pages just click on sidebar in the same way.
 
-Know how to create top main menu
+## Know how to create top main menu
 
 Click on Appearance > Customize.
 
