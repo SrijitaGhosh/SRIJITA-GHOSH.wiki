@@ -25,6 +25,7 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 
 
 
+
 **STEP 2**
 
 ## How to get a Domain
@@ -43,6 +44,7 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 ![Start with a free website](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-09%20223038_LI.jpg)
 
 
+
 **STEP 3**
 
 ## Name your site here
@@ -59,6 +61,8 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 * Enter a **title**.
 
 * Click on **Save setting** > **Return to My Page**.
+
+
 
 STEP 4
 
@@ -79,6 +83,8 @@ STEP 4
 
 * Click on **Publish**.
 
+
+
 STEP 5
 
 ## HOW TO ADD NEW PAGES
@@ -89,7 +95,7 @@ STEP 5
 
 ![Add a Page](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20131722.png)
 
-* Pick a pre-defined layout.
+* Pick a **pre-defined layout**.
 
 * A new screen will open.
 
@@ -97,15 +103,26 @@ STEP 5
 ![Click on publish.](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20131907.png)
 
 
-* Click on Publish.
+* Click on **Publish**.
 
 You can create more pages just click on sidebar in the same way.
 
+
+
 **STEP 6**
+
+## Name your site identity
+
+* Click on **Appearance** > **Customize**.
+
+* Now open **Site identity** > **Put Site Title**.
+
+
+STEP 7
 
 ## Know how to create top main menu
 
-* Click on **Appearance **> **Customize**.
+* Click on **Appearance**  > **Customize**.
 
 ![Appearance > Customize](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20134851.png)
 
@@ -113,7 +130,7 @@ You can create more pages just click on sidebar in the same way.
 
 ![Create New Menus](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20140913.png)
 
-* Now** Name Your Menu** > **Menu Location**.
+* Now  **Name Your Menu** > **Menu Location** .
 
 ![Menus > Menu Location](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20141146.png)
 
@@ -124,4 +141,7 @@ You can create more pages just click on sidebar in the same way.
 ![Choose Menus accordingly](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20141252.png)
 
 * Click on **Save Changes**.
+
+Go back to **My Home** > **Confirm Email** > 
+
 
