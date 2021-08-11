@@ -87,3 +87,6 @@ STEP 5
 
 **You can choose any of the following:**
 
+![Add a Page](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20131722.png)
+
+
