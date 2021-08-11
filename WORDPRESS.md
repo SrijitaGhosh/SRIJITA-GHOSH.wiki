@@ -82,3 +82,8 @@ STEP 4
 STEP 5
 
 ## HOW TO ADD NEW PAGES
+
+* On the sidebar, click on **Pages** > **Add New** > **Add a Page**
+
+**You can choose any of the following:**
+
