@@ -58,3 +58,17 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 
 ## Know how to create a page
 
+
+* On the next screen, **My Home** page will open.
+
+* On the sidebar, click on **Pages** > **Add New**.
+
+
+![How to create page](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-09%20224400_LI.jpg)
+
+
+* Choose a **layout** of your preference. 
+
+* You can also select **Blank Page** and **Edit**. 
+
+* Click on **Publish**.
