@@ -118,7 +118,7 @@ You can create more pages just click on sidebar in the same way.
 * Now open **Site identity** > **Put Site Title**.
 
 
-STEP 7
+**STEP 7**
 
 ## Know how to create top main menu
 
@@ -143,4 +143,5 @@ STEP 7
 * Click on **Save Changes**.
 
 Go back to **My Home** > **Confirm Email**  
+
 
