@@ -144,4 +144,3 @@ STEP 7
 
 Go back to **My Home** > **Confirm Email**  
 
-
