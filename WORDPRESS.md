@@ -142,6 +142,6 @@ STEP 7
 
 * Click on **Save Changes**.
 
-Go back to **My Home** > **Confirm Email** > 
+Go back to **My Home** > **Confirm Email**  
 
 
