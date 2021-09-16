@@ -144,5 +144,8 @@ You can create more pages just click on sidebar in the same way.
 
 Go back to **My Home** > **Confirm Email**  
 
+* Now Launch Your Site
+![Launch your site](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20135906.png)
+
 ![Welcome to new page](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20143256.png)
 
