@@ -149,6 +149,12 @@ Go back to **My Home** > **Confirm Email**
 
 ##  Now Launch Your Site
 ![Launch your site](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20135906.png)
+ 
+* Now your site is launched.
+
+![Site launched](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20140123.png)
+
+* Now welcome to the new World.
 
 ![Welcome to new page](https://github.com/SrijitaGhosh/ECT2021/blob/main/Screenshot%202021-08-11%20143256.png)
 
