@@ -8,9 +8,10 @@ WordPress is web publishing software where you can create and publish a beautifu
 To know more about WordPress: 
 https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaign=google_wpcom_search_brand_desktop_in_en&utm_medium=paid_search&keyword=wordpress&creative=329641414965&campaignid=683204332&adgroupid=31861711621&matchtype=e&device=c&network=g&targetid=aud-1246208845676:kwd-313411415&gclsrc=aw.ds&gclid=CjwKCAjw0qOIBhBhEiwAyvVcf_rao2JHmaaYD2e2Sw3iw4vEcgAhTHvAujIidRn0Ib7eJ5QeMQpyiBoCIS4QAvD_BwE
 
+**STEP 1**
+
 ## How to create an account on WordPress
 
-**STEP 1**
 * Go to WordPress Website.
 
 * Click on **Start your website**.
@@ -64,7 +65,7 @@ https://wordpress.com/create/?v=india_go_to_market&utm_source=google&utm_campaig
 
 
 
-STEP 4
+**STEP 4**
 
 ## Know how to create a page
 
@@ -85,9 +86,9 @@ STEP 4
 
 
 
-STEP 5
+**STEP 5**
 
-## HOW TO ADD NEW PAGES
+## How To Add New Pages
 
 * On the sidebar, click on **Pages** > **Add New** > **Add a Page**
 
